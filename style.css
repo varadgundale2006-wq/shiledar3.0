@@ -168,6 +168,7 @@ section h2::after {
   box-shadow: var(--shadow-soft);
   transition: transform 0.35s ease, box-shadow 0.35s ease;
   border-top: 4px solid var(--color-saffron);
+  text-decoration: none;
 }
 
 .location-card:hover {
@@ -442,5 +443,119 @@ footer {
 @media (max-width: 900px) {
   .place-experience {
     grid-template-columns: 1fr;
+  }
+}
+
+/* Floating Circle Button */
+#chatToggle{
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 65px;
+  height: 65px;
+  background: linear-gradient(135deg,#7b5a3a,#c79b63);
+  color: white;
+  font-size: 28px;
+  border-radius: 50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+  box-shadow:0 6px 18px rgba(0,0,0,0.4);
+  transition:0.3s;
+  z-index:9999;
+}
+
+/* Hover Animation */
+#chatToggle:hover{
+  transform: scale(1.15);
+  background: linear-gradient(135deg,#8b6b45,#e0b37a);
+}
+
+/* Chat Window */
+#chatWindow{
+  position: fixed;
+  bottom: 100px;
+  right: 25px;
+  width: 320px;
+  height: 420px;
+  background: #f7f2ea;
+  border-radius: 18px;
+  box-shadow:0 12px 30px rgba(0,0,0,0.45);
+  display:none;
+  flex-direction:column;
+  overflow:hidden;
+  font-family: 'Segoe UI', sans-serif;
+  z-index:9999;
+}
+
+/* When open */
+#chatWindow.open{
+  display:flex;
+  animation: pop 0.25s ease;
+}
+
+@keyframes pop{
+  from{ transform:scale(0.7); opacity:0;}
+  to{ transform:scale(1); opacity:1;}
+}
+
+
+
+/* ============================= */
+/* Smart Trekking Safety Tracker */
+/* ============================= */
+
+#trackerBox {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: linear-gradient(135deg, #1b1b1b, #2c3e50);
+  color: #ffffff;
+  padding: 14px 18px;
+  border-radius: 12px;
+  font-size: 14px;
+  z-index: 9999;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(6px);
+  transition: all 0.3s ease;
+  width: 220px;
+}
+
+#trackerBox strong {
+  display: block;
+  font-size: 15px;
+  margin-bottom: 6px;
+  color: #ffd700;
+}
+
+
+
+#trackerStatus {
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+/* Lost Alert Style */
+#trackerBox.alert {
+  background: linear-gradient(135deg, #8b0000, #ff0000);
+  animation: pulse 1s infinite;
+}
+
+/* Pulse animation */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #trackerBox {
+    bottom: 10px;
+    left: 10px;
+    width: 180px;
+    font-size: 12px;
   }
 }
