@@ -2,7 +2,7 @@
    GEMINI API CONFIG
 ================================= */
 
-const API_KEY ="AIzaSyAuJWOYCCFL74XE0uEymJD8lmFdMKY29j4";  // <-- Put new key here
+const API_KEY = "AIzaSyBGxO4K5qJF9B4PIz_Sh0aAUJtBLfmRa14";  // <-- Put new key here
 
 /* ===============================
    DYNAMIC STYLING (Auto CSS)
