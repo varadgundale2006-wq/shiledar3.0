@@ -78,14 +78,35 @@
             </div>
         </section>
 
-        <section class="next-stop">
-            <a href="history.html">गडाचा इतिहास पहा →</a>
-        </section>
-    </main>
-
+       
     <footer>
         <p>&copy; 2026 शिलेदार | रांगणागड किल्ला</p>
     </footer>
+
+    <div id="chatToggle" onclick="toggleChat()">
+    💬
+  </div>
+
+  <!-- Chat Window -->
+  <div id="chatWindow">
+    <div id="chatHeader">Rangna Fort Guide</div>
+
+    <div id="messages"></div>
+
+    <div id="chatInputArea">
+      <input id="userInput" placeholder="Ask about Rangna Fort..." />
+      <button onclick="sendMessage()">➤</button>
+    </div>
+  </div>
+
+  <script src="chatbot.js"></script>
+
+  <script>
+    function toggleChat() {
+      const box = document.getElementById("chatWindow");
+      box.classList.toggle("open");
+    }
+  </script>
 </body>
 
 </html>

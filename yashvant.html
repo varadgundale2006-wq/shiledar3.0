@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="mr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>यशवंत दरवाजा - शिलेदार</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <div class="logo">शिलेदार</div>
+        <ul class="nav-links">
+          <li><a href="index.html">मुखपृष्ठ</a></li>
+          <li><a href="index.html#locations">वास्तू</a></li>
+          <li><a href="index.html#gallery">छायाचित्रे</a></li>
+          <li><a href="feedback.html">संपर्क</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="place-page">
+      <!-- HERO -->
+      <section class="place-hero">
+        <h1>यशवंत दरवाजा</h1>
+        <p>रांगणागडावरील आतील संरक्षणरचनेतील महत्त्वाचा दरवाजा</p>
+      </section>
+
+      <!-- AUDIO + VIEW -->
+      <section class="place-experience">
+        <div class="place-audio">
+          <h3>🔊 अनुभव ऐका</h3>
+          <audio controls>
+            <source src="audio/yashvantdoor.mp4" type="audio/mp4" />
+          </audio>
+
+          <div class="place-quick-info">
+            <p><strong>प्रकार:</strong> संरक्षणात्मक दरवाजा</p>
+            <p><strong>विशेष:</strong> गडाच्या आतील भागाचे रक्षण करणारी रचना</p>
+            <p>
+              <strong>अनुभव:</strong> दुर्गबांधणी व संरक्षणव्यवस्थेची कल्पना येते
+            </p>
+          </div>
+        </div>
+
+        <div class="place-visual">
+          <img src="images/rangnafortyahvantdoor.jpeg" alt="यशवंत दरवाजा" />
+        </div>
+      </section>
+
+      <!-- STORY -->
+      <section class="place-story">
+        <div class="story-card">
+          <p>
+            यशवंत दरवाजा हा रांगणा गडाच्या आतील संरक्षणरचनेतील महत्त्वाचा दरवाजा
+            मानला जातो. मुख्य प्रवेशद्वार पार केल्यानंतर गडाच्या मध्यभागी प्रवेश
+            करण्यापूर्वी हा दरवाजा लागतो.
+          </p>
+        </div>
+
+        <div class="story-card">
+          <p>
+            शत्रूने पहिला दरवाजा जिंकला तरी त्याला लगेच गडाच्या मुख्य भागात पोहोचता
+            येऊ नये म्हणून हा दरवाजा बांधण्यात आला होता. येथे पहारेकरी तैनात राहत
+            आणि पुढील प्रवेशावर नियंत्रण ठेवले जात असे.
+          </p>
+        </div>
+
+        <div class="story-card">
+          <p>
+            या दरवाजामुळे गडाला दुहेरी सुरक्षा मिळत असे. आजही या दरवाजाचे दगडी
+            बांधकाम व तटबंदीचे अवशेष दिसतात, ज्यावरून मराठा काळातील मजबूत
+            दुर्गबांधणीची कल्पना येते.
+          </p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>&copy; 2026 शिलेदार | रांगणागड किल्ला</p>
+    </footer>
+
+    <div id="chatToggle" onclick="toggleChat()">
+    💬
+  </div>
+
+  <!-- Chat Window -->
+  <div id="chatWindow">
+    <div id="chatHeader">Rangna Fort Guide</div>
+
+    <div id="messages"></div>
+
+    <div id="chatInputArea">
+      <input id="userInput" placeholder="Ask about Rangna Fort..." />
+      <button onclick="sendMessage()">➤</button>
+    </div>
+  </div>
+
+  <script src="chatbot.js"></script>
+
+  <script>
+    function toggleChat() {
+      const box = document.getElementById("chatWindow");
+      box.classList.toggle("open");
+    }
+  </script>
+  </body>
+</html>

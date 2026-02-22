@@ -2,7 +2,7 @@
    GEMINI API CONFIG
 ================================= */
 
-const API_KEY = "AIzaSyBGxO4K5qJF9B4PIz_Sh0aAUJtBLfmRa14";  // <-- Put new key here
+const API_KEY ="AIzaSyAuJWOYCCFL74XE0uEymJD8lmFdMKY29j4";  // <-- Put new key here
 
 /* ===============================
    DYNAMIC STYLING (Auto CSS)
@@ -173,7 +173,7 @@ async function sendMessage(){
                 {
                   text:`
 You are a professional historical guide of Rangna Fort in Maharashtra.
-Answer clearly in English.
+Answer clearly in marathi.
 If the question is unrelated to Rangna Fort, politely refuse.
 
 Question: ${msg}

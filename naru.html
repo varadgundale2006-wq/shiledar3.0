@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="mr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>नारू (नाळू) दरवाजा - शिलेदार</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <div class="logo">शिलेदार</div>
+        <ul class="nav-links">
+          <li><a href="index.html">मुखपृष्ठ</a></li>
+          <li><a href="index.html#locations">वास्तू</a></li>
+          <li><a href="index.html#gallery">छायाचित्रे</a></li>
+          <li><a href="feedback.html">संपर्क</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="place-page">
+
+      <!-- HERO -->
+      <section class="place-hero">
+        <h1>नारू (नाळू) दरवाजा</h1>
+        <p>गडावरील गुप्त ये-जा आणि संरक्षणासाठी वापरला जाणारा दुय्यम प्रवेशमार्ग</p>
+      </section>
+
+      <!-- AUDIO GUIDES -->
+      <section class="audio-section">
+        <div class="audio-card">
+          <h3>नारू दरवाजा</h3>
+          <audio controls>
+            <source src="audio/narudoor.aac" type="audio/aac" />
+          </audio>
+        </div>
+      </section>
+
+      <!-- IMAGES -->
+      <section class="place-gallery">
+        <div class="gallery-grid">
+          <img src="images/narudarwaja.jpeg" alt="नारू (नाळू) दरवाजा" />
+        </div>
+      </section>
+
+      <!-- STORIES -->
+      <section class="place-story">
+
+        <div class="story-card">
+          <h3>इतिहास</h3>
+          <p>
+            नारू किंवा नाळू दरवाजा हा रांगणा गडावरील दुय्यम प्रवेशमार्ग म्हणून ओळखला जातो.
+            मुख्य दरवाजावर हल्ला झाल्यास गडात ये-जा करण्यासाठी आणि गुप्त हालचालींसाठी या
+            मार्गाचा उपयोग केला जात असे.
+          </p>
+        </div>
+
+        <div class="story-card">
+          <h3>लष्करी महत्त्व</h3>
+          <p>
+            दरवाजाची रचना अरुंद व वाकडी असल्यामुळे शत्रूला मोठ्या संख्येने आत प्रवेश करता
+            येत नसे. वरून पहारा ठेवून दगड किंवा बाणांचा मारा करून शत्रूला रोखता येत असे.
+          </p>
+        </div>
+
+        <div class="story-card">
+          <h3>आजची स्थिती</h3>
+          <p>
+            आज येथे दगडी भिंती व तटबंदीचे काही अवशेष पाहायला मिळतात. हे अवशेष त्या काळातील
+            मजबूत दुर्गबांधणी आणि संरक्षण व्यवस्थेची साक्ष देतात.
+          </p>
+        </div>
+
+      </section>
+
+      
+    </main>
+
+    <footer>
+      <p>&copy; 2026 शिलेदार | रांगणागड किल्ला</p>
+    </footer>
+    <div id="chatToggle" onclick="toggleChat()">
+    💬
+  </div>
+
+  <!-- Chat Window -->
+  <div id="chatWindow">
+    <div id="chatHeader">Rangna Fort Guide</div>
+
+    <div id="messages"></div>
+
+    <div id="chatInputArea">
+      <input id="userInput" placeholder="Ask about Rangna Fort..." />
+      <button onclick="sendMessage()">➤</button>
+    </div>
+  </div>
+
+  <script src="chatbot.js"></script>
+
+  <script>
+    function toggleChat() {
+      const box = document.getElementById("chatWindow");
+      box.classList.toggle("open");
+    }
+  </script>
+  </body>
+</html>
