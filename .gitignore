@@ -1,0 +1,18 @@
+# node modules
+node_modules/
+feedback-form-node/node_modules/
+
+# audio & video
+audio/
+*.mp3
+*.wav
+*.m4a
+*.mp4
+*.ogg
+
+# system files
+.DS_Store
+Thumbs.db
+
+# optional
+.env
